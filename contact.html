@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="See the Mellow dessert website contact form demonstration.">
+  <title>Contact | Mellow</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/contact.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Mellow homepage">mellow<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+<li><a href="desserts.html">Desserts</a></li>
+<li><a href="story.html">Our Story</a></li>
+<li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-banner" aria-labelledby="contact-page-title">
+      <div class="container narrow-intro">
+        <p class="eyebrow">LET'S SAY HELLO</p>
+        <h1 id="contact-page-title">A little note for <em>Mellow.</em></h1>
+        <p>Have a question about the dessert selection or the website idea? This contact page shows how visitors could get in touch with a dessert shop.</p>
+      </div>
+    </section>
+
+    <section class="section-space" aria-labelledby="contact-form-title">
+      <div class="container contact-layout">
+        <div class="contact-information">
+          <p class="eyebrow">ABOUT THIS PAGE</p>
+          <h2 id="contact-form-title">We'd love to hear from you.</h2>
+          <p>Mellow is a student website project for DGME 169. It is a dessert shop concept, not an operating business. There is no physical location or ordering service.</p>
+          <div class="contact-note">
+            <h3>Contact details</h3>
+            <p><strong>Website:</strong> Mellow dessert shop concept</p>
+            <p><strong>Project:</strong> DGME 169 · Tasnim Alnatour</p>
+            <p><strong>Messages:</strong> The sample form is for demonstration only and does not send emails.</p>
+          </div>
+          <img class="contact-image" src="images/tiramisu.webp" alt="Tiramisu with creamy coffee layers on a plate" width="1528" height="505" loading="lazy">
+        </div>
+        <div class="form-panel">
+          <form id="contact-form" action="#form-feedback" method="post">
+            <p class="form-intro">Try the form below. Required fields are marked with an asterisk (*).</p>
+            <div class="form-field">
+              <label for="visitor-name">Your name <span aria-hidden="true">*</span></label>
+              <input id="visitor-name" name="name" type="text" autocomplete="name" required maxlength="80" placeholder="Your name">
+            </div>
+            <div class="form-field">
+              <label for="visitor-email">Email address <span aria-hidden="true">*</span></label>
+              <input id="visitor-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="you@example.com">
+            </div>
+            <div class="form-field">
+              <label for="visitor-message">Your message <span aria-hidden="true">*</span></label>
+              <textarea id="visitor-message" name="message" rows="7" required maxlength="1200" placeholder="Tell us what's on your mind..."></textarea>
+            </div>
+            <button type="submit" class="button button-primary">Try the contact form <span aria-hidden="true">→</span></button>
+            <p class="form-disclaimer">This is a front-end demonstration. No information will be sent or saved.</p>
+            <p id="form-feedback" class="form-feedback" tabindex="-1" role="status" aria-live="polite" hidden>Thanks for trying the form! This is a class project, so your message was not sent.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="logo footer-logo" href="index.html" aria-label="Mellow homepage">mellow<span>.</span></a>
+        <p>A little sweetness for every day.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+<a href="desserts.html">Desserts</a>
+<a href="story.html">Our Story</a>
+<a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <small>© 2026 Mellow. All rights reserved.</small>
+      <small>DGME 169 · Designed by Tasnim Alnatour</small>
+    </div>
+  </footer>
+</body>
+</html>
